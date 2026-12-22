@@ -62,3 +62,4 @@ Set both delay lines to different lengths and keep feedback around the midpoint 
 u-he and More Feedback Machine are trademarks of their respective owner. Quoted opinions are illustrative. Behaviour and interface details may differ between plugin versions and hosts on Windows.
 
 <!-- m:7b01a51b83 -->
+
